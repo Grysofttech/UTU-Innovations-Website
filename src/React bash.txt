@@ -1,0 +1,3 @@
+npx create-react-app utu-innovations
+cd utu-innovations
+npm install framer-motion
